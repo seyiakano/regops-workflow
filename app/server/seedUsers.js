@@ -14,12 +14,12 @@ export const SEED_PASSWORD = "password123";
 // isAdmin gates the Workflow Templates tab (create/delete process types) —
 // "admins/executives only" per user request, treated as the same group here.
 const SEED_USERS = [
-  { name: "A. Akano", email: "a.akano@coinbase.com", approverRole: null, isAdmin: false },
-  { name: "J. Ops Reviewer", email: "j.reviewer@coinbase.com", approverRole: "Manager", isAdmin: false },
-  { name: "M. Compliance Officer", email: "m.compliance@coinbase.com", approverRole: "Compliance", isAdmin: false },
-  { name: "S. Senior Manager", email: "s.manager@coinbase.com", approverRole: "Senior Manager", isAdmin: false },
-  { name: "L. Counsel", email: "l.counsel@coinbase.com", approverRole: "Legal", isAdmin: false },
-  { name: "E. Executive", email: "e.exec@coinbase.com", approverRole: "Executive", isAdmin: true },
+  { name: "A. Akano", email: "a.akano@example.com", approverRole: null, isAdmin: false },
+  { name: "J. Ops Reviewer", email: "j.reviewer@example.com", approverRole: "Manager", isAdmin: false },
+  { name: "M. Compliance Officer", email: "m.compliance@example.com", approverRole: "Compliance", isAdmin: false },
+  { name: "S. Senior Manager", email: "s.manager@example.com", approverRole: "Senior Manager", isAdmin: false },
+  { name: "L. Counsel", email: "l.counsel@example.com", approverRole: "Legal", isAdmin: false },
+  { name: "E. Executive", email: "e.exec@example.com", approverRole: "Executive", isAdmin: true },
 ];
 
 export function seedUsers() {

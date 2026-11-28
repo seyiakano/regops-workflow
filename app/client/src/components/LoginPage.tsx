@@ -35,7 +35,7 @@ export function LoginPage() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@coinbase.com"
+              placeholder="you@example.com"
               autoFocus
               required
             />
@@ -55,7 +55,7 @@ export function LoginPage() {
           </button>
         </form>
         <p className="muted login-hint">
-          Prototype seed accounts (e.g. <code>a.akano@coinbase.com</code>) use the password{" "}
+          Prototype seed accounts (e.g. <code>a.akano@example.com</code>) use the password{" "}
           <code>password123</code>.
         </p>
       </div>

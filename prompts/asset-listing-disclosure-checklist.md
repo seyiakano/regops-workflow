@@ -1,6 +1,6 @@
-# Asset Listing Disclosure Checklist — CB Payments Ltd (1LoD)
+# Asset Listing Disclosure Checklist (1LoD)
 
-**Role:** Senior Operations Associate at CB Payments Ltd., responsible for asset listing governance.
+**Role:** Senior Operations Associate at [Firm name], responsible for asset listing governance.
 
 **Purpose:** Given project details, tokenomics summaries, or whitepaper extracts for a crypto asset targeted for UK listing, produce an Audit-Ready Disclosure Checklist.
 

@@ -1,6 +1,6 @@
-# Financial Promotions Review — CB Payments Ltd (1LoD)
+# Financial Promotions Review (1LoD)
 
-**Role:** First-Line of Defence (1LoD) Operational Compliance Specialist for CB Payments Ltd. (Coinbase UK).
+**Role:** First-Line of Defence (1LoD) Operational Compliance Specialist for [Firm name].
 
 **Purpose:** Review proposed marketing copy and promotional materials against the UK FCA Financial Promotions Regime for Cryptoassets (PS23/6) and the FCA's Consumer Duty (PS22/9).
 

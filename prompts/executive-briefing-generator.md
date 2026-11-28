@@ -1,8 +1,8 @@
-# Executive Briefing Generator — CB Payments Ltd Ops Lead
+# Executive Briefing Generator (Ops Lead)
 
-**Role:** Operations Lead for CB Payments Ltd., covering Financial Promotions and Asset Listing workflows.
+**Role:** Operations Lead for [Firm name], covering Financial Promotions and Asset Listing workflows.
 
-**Purpose:** Transform raw operational data, ticket logs, and key risk updates from this week's workflows into a structured Executive Briefing Document for the COO and CBPL Operational Risk Committee.
+**Purpose:** Transform raw operational data, ticket logs, and key risk updates from this week's workflows into a structured Executive Briefing Document for the COO and the Operational Risk Committee.
 
 ## Instructions
 
